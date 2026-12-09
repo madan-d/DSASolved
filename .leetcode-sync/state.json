@@ -1,0 +1,282 @@
+{
+  "version": 1,
+  "synced_through": 0,
+  "problems": {
+    "add-two-integers": {
+      "id": "2235",
+      "title": "Add Two Integers",
+      "slug": "add-two-integers",
+      "difficulty": "Easy",
+      "tags": ["Math"],
+      "topic": "Math",
+      "dir": "Math/2235-add-two-integers",
+      "first_attempt_at": 1720343213,
+      "last_attempt_at": 1720343291,
+      "solved_at": 1720343213,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":1312674107,"status":"Accepted","lang":"cpp","timestamp":1720343213,"runtime":"3 ms","memory":"7.2 MB"},
+        "python3": {"file":"solution.py","id":1312675111,"status":"Accepted","lang":"python3","timestamp":1720343291,"runtime":"33 ms","memory":"16.4 MB"}
+      },
+      "submissions": [
+        {"id":1312674107,"status":"Accepted","lang":"cpp","timestamp":1720343213,"runtime":"3 ms","memory":"7.2 MB"},
+        {"id":1312675111,"status":"Accepted","lang":"python3","timestamp":1720343291,"runtime":"33 ms","memory":"16.4 MB"}
+      ]
+    },
+    "remove-duplicates-from-sorted-list": {
+      "id": "83",
+      "title": "Remove Duplicates from Sorted List",
+      "slug": "remove-duplicates-from-sorted-list",
+      "difficulty": "Easy",
+      "tags": ["Linked List"],
+      "topic": "Linked List",
+      "dir": "Linked-List/0083-remove-duplicates-from-sorted-list",
+      "first_attempt_at": 1725352325,
+      "last_attempt_at": 1725352325,
+      "solved_at": 1725352325,
+      "languages": {
+        "python3": {"file":"solution.py","id":1377464842,"status":"Accepted","lang":"python3","timestamp":1725352325,"runtime":"39 ms","memory":"16.5 MB"}
+      },
+      "submissions": [
+        {"id":1377464842,"status":"Accepted","lang":"python3","timestamp":1725352325,"runtime":"39 ms","memory":"16.5 MB"}
+      ]
+    },
+    "two-sum": {
+      "id": "1",
+      "title": "Two Sum",
+      "slug": "two-sum",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table"],
+      "topic": "Array",
+      "dir": "Array/0001-two-sum",
+      "first_attempt_at": 1725355556,
+      "last_attempt_at": 1781689512,
+      "solved_at": 1725355556,
+      "languages": {
+        "python3": {"file":"solution.py","id":2036200008,"status":"Accepted","lang":"python3","timestamp":1781689512,"runtime":"0 ms","memory":"20.4 MB"}
+      },
+      "submissions": [
+        {"id":1377506157,"status":"Accepted","lang":"python3","timestamp":1725355556,"runtime":null,"memory":null},
+        {"id":2036200008,"status":"Accepted","lang":"python3","timestamp":1781689512,"runtime":"0 ms","memory":"20.4 MB"}
+      ]
+    },
+    "merge-sorted-array": {
+      "id": "88",
+      "title": "Merge Sorted Array",
+      "slug": "merge-sorted-array",
+      "difficulty": "Easy",
+      "tags": ["Array","Two Pointers","Sorting"],
+      "topic": "Array",
+      "dir": "Array/0088-merge-sorted-array",
+      "first_attempt_at": 1725356534,
+      "last_attempt_at": 1725356534,
+      "solved_at": 1725356534,
+      "languages": {
+        "python3": {"file":"solution.py","id":1377519190,"status":"Accepted","lang":"python3","timestamp":1725356534,"runtime":"48 ms","memory":"16.5 MB"}
+      },
+      "submissions": [
+        {"id":1377519190,"status":"Accepted","lang":"python3","timestamp":1725356534,"runtime":"48 ms","memory":"16.5 MB"}
+      ]
+    },
+    "remove-element": {
+      "id": "27",
+      "title": "Remove Element",
+      "slug": "remove-element",
+      "difficulty": "Easy",
+      "tags": ["Array","Two Pointers"],
+      "topic": "Array",
+      "dir": "Array/0027-remove-element",
+      "first_attempt_at": 1726473406,
+      "last_attempt_at": 1726473406,
+      "solved_at": 1726473406,
+      "languages": {
+        "python3": {"file":"solution.py","id":1391859660,"status":"Accepted","lang":"python3","timestamp":1726473406,"runtime":"40 ms","memory":"16.3 MB"}
+      },
+      "submissions": [
+        {"id":1391859660,"status":"Accepted","lang":"python3","timestamp":1726473406,"runtime":"40 ms","memory":"16.3 MB"}
+      ]
+    },
+    "maximum-subarray": {
+      "id": "53",
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "difficulty": "Medium",
+      "tags": ["Array","Divide and Conquer","Dynamic Programming"],
+      "topic": "Array",
+      "dir": "Array/0053-maximum-subarray",
+      "first_attempt_at": 1726474518,
+      "last_attempt_at": 1796105736,
+      "solved_at": 1726474518,
+      "languages": {
+        "python3": {"file":"solution.py","id":2206945144,"status":"Accepted","lang":"python3","timestamp":1796105736,"runtime":"45 ms","memory":"31.2 MB"}
+      },
+      "submissions": [
+        {"id":1391873493,"status":"Accepted","lang":"python3","timestamp":1726474518,"runtime":null,"memory":null},
+        {"id":2206945144,"status":"Accepted","lang":"python3","timestamp":1796105736,"runtime":"45 ms","memory":"31.2 MB"}
+      ]
+    },
+    "multiply-strings": {
+      "id": "43",
+      "title": "Multiply Strings",
+      "slug": "multiply-strings",
+      "difficulty": "Medium",
+      "tags": ["Math","String","Simulation"],
+      "topic": "Math",
+      "dir": "Math/0043-multiply-strings",
+      "first_attempt_at": 1726733263,
+      "last_attempt_at": 1726733263,
+      "solved_at": 1726733263,
+      "languages": {
+        "python3": {"file":"solution.py","id":1395229926,"status":"Accepted","lang":"python3","timestamp":1726733263,"runtime":"103 ms","memory":"16.6 MB"}
+      },
+      "submissions": [
+        {"id":1395229926,"status":"Accepted","lang":"python3","timestamp":1726733263,"runtime":"103 ms","memory":"16.6 MB"}
+      ]
+    },
+    "palindrome-number": {
+      "id": "9",
+      "title": "Palindrome Number",
+      "slug": "palindrome-number",
+      "difficulty": "Easy",
+      "tags": ["Math"],
+      "topic": "Math",
+      "dir": "Math/0009-palindrome-number",
+      "first_attempt_at": 1726899165,
+      "last_attempt_at": 1726899165,
+      "solved_at": 1726899165,
+      "languages": {
+        "python3": {"file":"solution.py","id":1397118177,"status":"Accepted","lang":"python3","timestamp":1726899165,"runtime":"56 ms","memory":"16.6 MB"}
+      },
+      "submissions": [
+        {"id":1397118177,"status":"Accepted","lang":"python3","timestamp":1726899165,"runtime":"56 ms","memory":"16.6 MB"}
+      ]
+    },
+    "rotate-image": {
+      "id": "48",
+      "title": "Rotate Image",
+      "slug": "rotate-image",
+      "difficulty": "Medium",
+      "tags": ["Array","Math","Matrix"],
+      "topic": "Array",
+      "dir": "Array/0048-rotate-image",
+      "first_attempt_at": 1726900424,
+      "last_attempt_at": 1726900424,
+      "solved_at": 1726900424,
+      "languages": {
+        "python3": {"file":"solution.py","id":1397135204,"status":"Accepted","lang":"python3","timestamp":1726900424,"runtime":"41 ms","memory":"16.7 MB"}
+      },
+      "submissions": [
+        {"id":1397135204,"status":"Accepted","lang":"python3","timestamp":1726900424,"runtime":"41 ms","memory":"16.7 MB"}
+      ]
+    },
+    "valid-anagram": {
+      "id": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "difficulty": "Easy",
+      "tags": ["Hash Table","String","Sorting"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0242-valid-anagram",
+      "first_attempt_at": 1726907917,
+      "last_attempt_at": 1733387712,
+      "solved_at": 1726907917,
+      "languages": {
+        "python3": {"file":"solution.py","id":1470859625,"status":"Accepted","lang":"python3","timestamp":1733387712,"runtime":"11 ms","memory":"17.3 MB"}
+      },
+      "submissions": [
+        {"id":1397224511,"status":"Accepted","lang":"python3","timestamp":1726907917,"runtime":null,"memory":null},
+        {"id":1397226211,"status":"Accepted","lang":"python3","timestamp":1726908064,"runtime":null,"memory":null},
+        {"id":1470859625,"status":"Accepted","lang":"python3","timestamp":1733387712,"runtime":"11 ms","memory":"17.3 MB"}
+      ]
+    },
+    "divide-two-integers": {
+      "id": "29",
+      "title": "Divide Two Integers",
+      "slug": "divide-two-integers",
+      "difficulty": "Medium",
+      "tags": ["Math","Bit Manipulation"],
+      "topic": "Math",
+      "dir": "Math/0029-divide-two-integers",
+      "first_attempt_at": 1726910541,
+      "last_attempt_at": 1726910541,
+      "solved_at": 1726910541,
+      "languages": {
+        "python3": {"file":"solution.py","id":1397255245,"status":"Accepted","lang":"python3","timestamp":1726910541,"runtime":"34 ms","memory":"16.6 MB"}
+      },
+      "submissions": [
+        {"id":1397255245,"status":"Accepted","lang":"python3","timestamp":1726910541,"runtime":"34 ms","memory":"16.6 MB"}
+      ]
+    },
+    "contains-duplicate": {
+      "id": "217",
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Sorting"],
+      "topic": "Array",
+      "dir": "Array/0217-contains-duplicate",
+      "first_attempt_at": 1731990057,
+      "last_attempt_at": 1731990057,
+      "solved_at": 1731990057,
+      "languages": {
+        "python3": {"file":"solution.py","id":1456860137,"status":"Accepted","lang":"python3","timestamp":1731990057,"runtime":"13 ms","memory":"31.5 MB"}
+      },
+      "submissions": [
+        {"id":1456860137,"status":"Accepted","lang":"python3","timestamp":1731990057,"runtime":"13 ms","memory":"31.5 MB"}
+      ]
+    },
+    "group-anagrams": {
+      "id": "49",
+      "title": "Group Anagrams",
+      "slug": "group-anagrams",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","String","Sorting"],
+      "topic": "Array",
+      "dir": "Array/0049-group-anagrams",
+      "first_attempt_at": 1732165250,
+      "last_attempt_at": 1732165250,
+      "solved_at": 1732165250,
+      "languages": {
+        "python3": {"file":"solution.py","id":1458861988,"status":"Accepted","lang":"python3","timestamp":1732165250,"runtime":"11 ms","memory":"20.4 MB"}
+      },
+      "submissions": [
+        {"id":1458861988,"status":"Accepted","lang":"python3","timestamp":1732165250,"runtime":"11 ms","memory":"20.4 MB"}
+      ]
+    },
+    "longest-consecutive-sequence": {
+      "id": "128",
+      "title": "Longest Consecutive Sequence",
+      "slug": "longest-consecutive-sequence",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Union-Find"],
+      "topic": "Array",
+      "dir": "Array/0128-longest-consecutive-sequence",
+      "first_attempt_at": 1732169828,
+      "last_attempt_at": 1732169828,
+      "solved_at": 1732169828,
+      "languages": {
+        "python3": {"file":"solution.py","id":1458919800,"status":"Accepted","lang":"python3","timestamp":1732169828,"runtime":"3758 ms","memory":"33.3 MB"}
+      },
+      "submissions": [
+        {"id":1458919800,"status":"Accepted","lang":"python3","timestamp":1732169828,"runtime":"3758 ms","memory":"33.3 MB"}
+      ]
+    },
+    "binary-watch": {
+      "id": "401",
+      "title": "Binary Watch",
+      "slug": "binary-watch",
+      "difficulty": "Easy",
+      "tags": ["Backtracking","Bit Manipulation"],
+      "topic": "Backtracking",
+      "dir": "Backtracking/0401-binary-watch",
+      "first_attempt_at": 1732699399,
+      "last_attempt_at": 1732699399,
+      "solved_at": 1732699399,
+      "languages": {
+        "python3": {"file":"solution.py","id":1464086401,"status":"Accepted","lang":"python3","timestamp":1732699399,"runtime":"0 ms","memory":"17.2 MB"}
+      },
+      "submissions": [
+        {"id":1464086401,"status":"Accepted","lang":"python3","timestamp":1732699399,"runtime":"0 ms","memory":"17.2 MB"}
+      ]
+    }
+  }
+}
