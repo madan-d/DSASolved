@@ -549,6 +549,281 @@
       "submissions": [
         {"id":1502583772,"status":"Accepted","lang":"python3","timestamp":1736400092,"runtime":"10 ms","memory":"19.9 MB"}
       ]
+    },
+    "sum-of-two-integers": {
+      "id": "371",
+      "title": "Sum of Two Integers",
+      "slug": "sum-of-two-integers",
+      "difficulty": "Medium",
+      "tags": ["Math","Bit Manipulation"],
+      "topic": "Math",
+      "dir": "Math/0371-sum-of-two-integers",
+      "first_attempt_at": 1736400415,
+      "last_attempt_at": 1736400415,
+      "solved_at": 1736400415,
+      "languages": {
+        "python3": {"file":"solution.py","id":1502588701,"status":"Accepted","lang":"python3","timestamp":1736400415,"runtime":"0 ms","memory":"17.9 MB"}
+      },
+      "submissions": [
+        {"id":1502588701,"status":"Accepted","lang":"python3","timestamp":1736400415,"runtime":"0 ms","memory":"17.9 MB"}
+      ]
+    },
+    "valid-parentheses": {
+      "id": "20",
+      "title": "Valid Parentheses",
+      "slug": "valid-parentheses",
+      "difficulty": "Easy",
+      "tags": ["String","Stack","Bracket Sequences"],
+      "topic": "String",
+      "dir": "String/0020-valid-parentheses",
+      "first_attempt_at": 1738556783,
+      "last_attempt_at": 1738556783,
+      "solved_at": 1738556783,
+      "languages": {
+        "python3": {"file":"solution.py","id":1529331392,"status":"Accepted","lang":"python3","timestamp":1738556783,"runtime":"0 ms","memory":"17.8 MB"}
+      },
+      "submissions": [
+        {"id":1529331392,"status":"Accepted","lang":"python3","timestamp":1738556783,"runtime":"0 ms","memory":"17.8 MB"}
+      ]
+    },
+    "min-stack": {
+      "id": "155",
+      "title": "Min Stack",
+      "slug": "min-stack",
+      "difficulty": "Medium",
+      "tags": ["Stack","Design"],
+      "topic": "Stack",
+      "dir": "Stack/0155-min-stack",
+      "first_attempt_at": 1738557189,
+      "last_attempt_at": 1738557189,
+      "solved_at": 1738557189,
+      "languages": {
+        "python3": {"file":"solution.py","id":1529337294,"status":"Accepted","lang":"python3","timestamp":1738557189,"runtime":"355 ms","memory":"21.4 MB"}
+      },
+      "submissions": [
+        {"id":1529337294,"status":"Accepted","lang":"python3","timestamp":1738557189,"runtime":"355 ms","memory":"21.4 MB"}
+      ]
+    },
+    "largest-rectangle-in-histogram": {
+      "id": "84",
+      "title": "Largest Rectangle in Histogram",
+      "slug": "largest-rectangle-in-histogram",
+      "difficulty": "Hard",
+      "tags": ["Array","Stack","Monotonic Stack","Range Minimum/Maximum Query"],
+      "topic": "Array",
+      "dir": "Array/0084-largest-rectangle-in-histogram",
+      "first_attempt_at": 1738562446,
+      "last_attempt_at": 1738562446,
+      "solved_at": 1738562446,
+      "languages": {
+        "python3": {"file":"solution.py","id":1529420348,"status":"Accepted","lang":"python3","timestamp":1738562446,"runtime":"143 ms","memory":"29.2 MB"}
+      },
+      "submissions": [
+        {"id":1529420348,"status":"Accepted","lang":"python3","timestamp":1738562446,"runtime":"143 ms","memory":"29.2 MB"}
+      ]
+    },
+    "next-greater-element-i": {
+      "id": "496",
+      "title": "Next Greater Element I",
+      "slug": "next-greater-element-i",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Stack","Monotonic Stack"],
+      "topic": "Array",
+      "dir": "Array/0496-next-greater-element-i",
+      "first_attempt_at": 1738563726,
+      "last_attempt_at": 1738563726,
+      "solved_at": 1738563726,
+      "languages": {
+        "python3": {"file":"solution.py","id":1529442090,"status":"Accepted","lang":"python3","timestamp":1738563726,"runtime":"18 ms","memory":"17.8 MB"}
+      },
+      "submissions": [
+        {"id":1529442090,"status":"Accepted","lang":"python3","timestamp":1738563726,"runtime":"18 ms","memory":"17.8 MB"}
+      ]
+    },
+    "daily-temperatures": {
+      "id": "739",
+      "title": "Daily Temperatures",
+      "slug": "daily-temperatures",
+      "difficulty": "Medium",
+      "tags": ["Array","Stack","Monotonic Stack"],
+      "topic": "Array",
+      "dir": "Array/0739-daily-temperatures",
+      "first_attempt_at": 1738570747,
+      "last_attempt_at": 1738570908,
+      "solved_at": 1738570747,
+      "languages": {
+        "python3": {"file":"solution.py","id":1529545099,"status":"Accepted","lang":"python3","timestamp":1738570908,"runtime":"83 ms","memory":"27.2 MB"}
+      },
+      "submissions": [
+        {"id":1529543132,"status":"Accepted","lang":"python3","timestamp":1738570747,"runtime":null,"memory":null},
+        {"id":1529545099,"status":"Accepted","lang":"python3","timestamp":1738570908,"runtime":"83 ms","memory":"27.2 MB"}
+      ]
+    },
+    "squares-of-a-sorted-array": {
+      "id": "977",
+      "title": "Squares of a Sorted Array",
+      "slug": "squares-of-a-sorted-array",
+      "difficulty": "Easy",
+      "tags": ["Array","Two Pointers","Sorting"],
+      "topic": "Array",
+      "dir": "Array/0977-squares-of-a-sorted-array",
+      "first_attempt_at": 1763890352,
+      "last_attempt_at": 1764318808,
+      "solved_at": 1763890352,
+      "languages": {
+        "python3": {"file":"solution.py","id":1841624487,"status":"Accepted","lang":"python3","timestamp":1764318808,"runtime":"3 ms","memory":"19.5 MB"}
+      },
+      "submissions": [
+        {"id":1837540964,"status":"Accepted","lang":"python3","timestamp":1763890352,"runtime":null,"memory":null},
+        {"id":1841624487,"status":"Accepted","lang":"python3","timestamp":1764318808,"runtime":"3 ms","memory":"19.5 MB"}
+      ]
+    },
+    "reverse-integer": {
+      "id": "7",
+      "title": "Reverse Integer",
+      "slug": "reverse-integer",
+      "difficulty": "Medium",
+      "tags": ["Math"],
+      "topic": "Math",
+      "dir": "Math/0007-reverse-integer",
+      "first_attempt_at": 1763895913,
+      "last_attempt_at": 1763895913,
+      "solved_at": 1763895913,
+      "languages": {
+        "python3": {"file":"solution.py","id":1837593057,"status":"Accepted","lang":"python3","timestamp":1763895913,"runtime":"40 ms","memory":"17.9 MB"}
+      },
+      "submissions": [
+        {"id":1837593057,"status":"Accepted","lang":"python3","timestamp":1763895913,"runtime":"40 ms","memory":"17.9 MB"}
+      ]
+    },
+    "remove-duplicates-from-sorted-array": {
+      "id": "26",
+      "title": "Remove Duplicates from Sorted Array",
+      "slug": "remove-duplicates-from-sorted-array",
+      "difficulty": "Easy",
+      "tags": ["Array","Two Pointers"],
+      "topic": "Array",
+      "dir": "Array/0026-remove-duplicates-from-sorted-array",
+      "first_attempt_at": 1764320631,
+      "last_attempt_at": 1783342855,
+      "solved_at": 1764320631,
+      "languages": {
+        "python3": {"file":"solution.py","id":2058052619,"status":"Accepted","lang":"python3","timestamp":1783342855,"runtime":"3 ms","memory":"20.4 MB"}
+      },
+      "submissions": [
+        {"id":1841640385,"status":"Accepted","lang":"python3","timestamp":1764320631,"runtime":null,"memory":null},
+        {"id":2058052619,"status":"Accepted","lang":"python3","timestamp":1783342855,"runtime":"3 ms","memory":"20.4 MB"}
+      ]
+    },
+    "move-zeroes": {
+      "id": "283",
+      "title": "Move Zeroes",
+      "slug": "move-zeroes",
+      "difficulty": "Easy",
+      "tags": ["Array","Two Pointers"],
+      "topic": "Array",
+      "dir": "Array/0283-move-zeroes",
+      "first_attempt_at": 1764326112,
+      "last_attempt_at": 1783344810,
+      "solved_at": 1764326112,
+      "languages": {
+        "python3": {"file":"solution.py","id":2058086305,"status":"Accepted","lang":"python3","timestamp":1783344810,"runtime":"6 ms","memory":"20.5 MB"}
+      },
+      "submissions": [
+        {"id":1841688795,"status":"Accepted","lang":"python3","timestamp":1764326112,"runtime":null,"memory":null},
+        {"id":2058086305,"status":"Accepted","lang":"python3","timestamp":1783344810,"runtime":"6 ms","memory":"20.5 MB"}
+      ]
+    },
+    "first-missing-positive": {
+      "id": "41",
+      "title": "First Missing Positive",
+      "slug": "first-missing-positive",
+      "difficulty": "Hard",
+      "tags": ["Array","Hash Table"],
+      "topic": "Array",
+      "dir": "Array/0041-first-missing-positive",
+      "first_attempt_at": 1781678896,
+      "last_attempt_at": 1781678896,
+      "solved_at": 1781678896,
+      "languages": {
+        "python3": {"file":"solution.py","id":2036014825,"status":"Accepted","lang":"python3","timestamp":1781678896,"runtime":"23 ms","memory":"35 MB"}
+      },
+      "submissions": [
+        {"id":2036014825,"status":"Accepted","lang":"python3","timestamp":1781678896,"runtime":"23 ms","memory":"35 MB"}
+      ]
+    },
+    "best-time-to-buy-and-sell-stock": {
+      "id": "121",
+      "title": "Best Time to Buy and Sell Stock",
+      "slug": "best-time-to-buy-and-sell-stock",
+      "difficulty": "Easy",
+      "tags": ["Array","Dynamic Programming"],
+      "topic": "Array",
+      "dir": "Array/0121-best-time-to-buy-and-sell-stock",
+      "first_attempt_at": 1781690036,
+      "last_attempt_at": 1781690036,
+      "solved_at": 1781690036,
+      "languages": {
+        "python3": {"file":"solution.py","id":2036209459,"status":"Accepted","lang":"python3","timestamp":1781690036,"runtime":"34 ms","memory":"28.7 MB"}
+      },
+      "submissions": [
+        {"id":2036209459,"status":"Accepted","lang":"python3","timestamp":1781690036,"runtime":"34 ms","memory":"28.7 MB"}
+      ]
+    },
+    "check-if-array-is-sorted-and-rotated": {
+      "id": "1752",
+      "title": "Check if Array Is Sorted and Rotated",
+      "slug": "check-if-array-is-sorted-and-rotated",
+      "difficulty": "Easy",
+      "tags": ["Array"],
+      "topic": "Array",
+      "dir": "Array/1752-check-if-array-is-sorted-and-rotated",
+      "first_attempt_at": 1783341764,
+      "last_attempt_at": 1783341764,
+      "solved_at": 1783341764,
+      "languages": {
+        "python3": {"file":"solution.py","id":2058034418,"status":"Accepted","lang":"python3","timestamp":1783341764,"runtime":"0 ms","memory":"19.2 MB"}
+      },
+      "submissions": [
+        {"id":2058034418,"status":"Accepted","lang":"python3","timestamp":1783341764,"runtime":"0 ms","memory":"19.2 MB"}
+      ]
+    },
+    "rotate-array": {
+      "id": "189",
+      "title": "Rotate Array",
+      "slug": "rotate-array",
+      "difficulty": "Medium",
+      "tags": ["Array","Math","Two Pointers"],
+      "topic": "Array",
+      "dir": "Array/0189-rotate-array",
+      "first_attempt_at": 1783343366,
+      "last_attempt_at": 1783343754,
+      "solved_at": 1783343366,
+      "languages": {
+        "python3": {"file":"solution.py","id":2058068024,"status":"Accepted","lang":"python3","timestamp":1783343754,"runtime":"3 ms","memory":"26.6 MB"}
+      },
+      "submissions": [
+        {"id":2058061292,"status":"Accepted","lang":"python3","timestamp":1783343366,"runtime":null,"memory":null},
+        {"id":2058068024,"status":"Accepted","lang":"python3","timestamp":1783343754,"runtime":"3 ms","memory":"26.6 MB"}
+      ]
+    },
+    "max-consecutive-ones": {
+      "id": "485",
+      "title": "Max Consecutive Ones",
+      "slug": "max-consecutive-ones",
+      "difficulty": "Easy",
+      "tags": ["Array"],
+      "topic": "Array",
+      "dir": "Array/0485-max-consecutive-ones",
+      "first_attempt_at": 1783345367,
+      "last_attempt_at": 1783345367,
+      "solved_at": 1783345367,
+      "languages": {
+        "python3": {"file":"solution.py","id":2058095914,"status":"Accepted","lang":"python3","timestamp":1783345367,"runtime":"16 ms","memory":"21.8 MB"}
+      },
+      "submissions": [
+        {"id":2058095914,"status":"Accepted","lang":"python3","timestamp":1783345367,"runtime":"16 ms","memory":"21.8 MB"}
+      ]
     }
   }
 }
