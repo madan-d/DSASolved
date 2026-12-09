@@ -4,14 +4,15 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 45 | 45 | 0 | 22 | 20 | 3 | 2026-12-01 |
+| 51 | 51 | 0 | 24 | 24 | 3 | 2026-12-06 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 27 | 27 | 0 | 11 | 13 | 3 |
+| [Array](Array/README.md) | 29 | 29 | 0 | 12 | 14 | 3 |
 | [Math](Math/README.md) | 6 | 6 | 0 | 2 | 4 | 0 |
+| [Other](Other/README.md) | 4 | 4 | 0 | 1 | 3 | 0 |
 | [Database](Database/README.md) | 2 | 2 | 0 | 2 | 0 | 0 |
 | [Hash Table](Hash-Table/README.md) | 2 | 2 | 0 | 1 | 1 | 0 |
 | [Linked List](Linked-List/README.md) | 2 | 2 | 0 | 1 | 1 | 0 |
@@ -24,7 +25,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-06 | [4136. Minimum Operations to Make Array Palindromic](Other/4136-minimum-operations-to-make-array-palindromic/README.md) | Accepted | python3 |
+| 2026-12-06 | [4134. K-Step Array Simulation](Other/4134-k-step-array-simulation/README.md) | Accepted | python3 |
+| 2026-12-05 | [4131. Decrypt the Message](Other/4131-decrypt-the-message/README.md) | Accepted | python3 |
+| 2026-12-05 | [4130. Time Needed to Receive Candy](Other/4130-time-needed-to-receive-candy/README.md) | Accepted | python3 |
+| 2026-12-01 | [15. 3Sum](Array/0015-3sum/README.md) | Accepted | python3 |
 | 2026-12-01 | [53. Maximum Subarray](Array/0053-maximum-subarray/README.md) | Accepted | python3 |
+| 2026-07-06 | [136. Single Number](Array/0136-single-number/README.md) | Accepted | python3 |
 | 2026-07-06 | [485. Max Consecutive Ones](Array/0485-max-consecutive-ones/README.md) | Accepted | python3 |
 | 2026-07-06 | [283. Move Zeroes](Array/0283-move-zeroes/README.md) | Accepted | python3 |
 | 2026-07-06 | [189. Rotate Array](Array/0189-rotate-array/README.md) | Accepted | python3 |
@@ -33,19 +40,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-07-06 | [1752. Check if Array Is Sorted and Rotated](Array/1752-check-if-array-is-sorted-and-rotated/README.md) | Accepted | python3 |
 | 2026-06-17 | [121. Best Time to Buy and Sell Stock](Array/0121-best-time-to-buy-and-sell-stock/README.md) | Accepted | python3 |
 | 2026-06-17 | [1. Two Sum](Array/0001-two-sum/README.md) | Accepted | python3 |
-| 2026-06-17 | [41. First Missing Positive](Array/0041-first-missing-positive/README.md) | Accepted | python3 |
-| 2025-11-28 | [283. Move Zeroes](Array/0283-move-zeroes/README.md) | Accepted | python3 |
-| 2025-11-28 | [26. Remove Duplicates from Sorted Array](Array/0026-remove-duplicates-from-sorted-array/README.md) | Accepted | python3 |
-| 2025-11-28 | [977. Squares of a Sorted Array](Array/0977-squares-of-a-sorted-array/README.md) | Accepted | python3 |
-| 2025-11-23 | [7. Reverse Integer](Math/0007-reverse-integer/README.md) | Accepted | python3 |
-| 2025-11-23 | [977. Squares of a Sorted Array](Array/0977-squares-of-a-sorted-array/README.md) | Accepted | python3 |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 0 | 1 |
-| 2026-07 | 3 | 6 |
+| 2026-12 | 5 | 6 |
+| 2026-07 | 4 | 7 |
 | 2026-06 | 2 | 3 |
 | 2025-11 | 4 | 5 |
 | 2025-02 | 5 | 6 |
@@ -62,6 +63,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 1 | [Two Sum](Array/0001-two-sum/README.md) | [Array](Array/README.md) | Easy | Solved | 2 | 2024-09-03 | 2024-09-03 |
 | 7 | [Reverse Integer](Math/0007-reverse-integer/README.md) | [Math](Math/README.md) | Medium | Solved | 1 | 2025-11-23 | 2025-11-23 |
 | 9 | [Palindrome Number](Math/0009-palindrome-number/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2024-09-21 | 2024-09-21 |
+| 15 | [3Sum](Array/0015-3sum/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-12-01 | 2026-12-01 |
 | 17 | [Letter Combinations of a Phone Number](Hash-Table/0017-letter-combinations-of-a-phone-number/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 1 | 2024-12-10 | 2024-12-10 |
 | 20 | [Valid Parentheses](String/0020-valid-parentheses/README.md) | [String](String/README.md) | Easy | Solved | 1 | 2025-02-03 | 2025-02-03 |
 | 26 | [Remove Duplicates from Sorted Array](Array/0026-remove-duplicates-from-sorted-array/README.md) | [Array](Array/README.md) | Easy | Solved | 2 | 2025-11-28 | 2025-11-28 |
@@ -86,6 +88,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 121 | [Best Time to Buy and Sell Stock](Array/0121-best-time-to-buy-and-sell-stock/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-06-17 | 2026-06-17 |
 | 122 | [Best Time to Buy and Sell Stock II](Array/0122-best-time-to-buy-and-sell-stock-ii/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2024-12-10 | 2024-12-10 |
 | 128 | [Longest Consecutive Sequence](Array/0128-longest-consecutive-sequence/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2024-11-21 | 2024-11-21 |
+| 136 | [Single Number](Array/0136-single-number/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-07-06 | 2026-07-06 |
 | 155 | [Min Stack](Stack/0155-min-stack/README.md) | [Stack](Stack/README.md) | Medium | Solved | 1 | 2025-02-03 | 2025-02-03 |
 | 182 | [Duplicate Emails](Database/0182-duplicate-emails/README.md) | [Database](Database/README.md) | Easy | Solved | 1 | 2024-12-19 | 2024-12-19 |
 | 189 | [Rotate Array](Array/0189-rotate-array/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2026-07-06 | 2026-07-06 |
@@ -104,3 +107,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 977 | [Squares of a Sorted Array](Array/0977-squares-of-a-sorted-array/README.md) | [Array](Array/README.md) | Easy | Solved | 2 | 2025-11-23 | 2025-11-23 |
 | 1752 | [Check if Array Is Sorted and Rotated](Array/1752-check-if-array-is-sorted-and-rotated/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-07-06 | 2026-07-06 |
 | 2235 | [Add Two Integers](Math/2235-add-two-integers/README.md) | [Math](Math/README.md) | Easy | Solved | 2 | 2024-07-07 | 2024-07-07 |
+| 4130 | [Time Needed to Receive Candy](Other/4130-time-needed-to-receive-candy/README.md) | [Other](Other/README.md) | Medium | Solved | 1 | 2026-12-05 | 2026-12-05 |
+| 4131 | [Decrypt the Message](Other/4131-decrypt-the-message/README.md) | [Other](Other/README.md) | Medium | Solved | 1 | 2026-12-05 | 2026-12-05 |
+| 4134 | [K-Step Array Simulation](Other/4134-k-step-array-simulation/README.md) | [Other](Other/README.md) | Easy | Solved | 1 | 2026-12-06 | 2026-12-06 |
+| 4136 | [Minimum Operations to Make Array Palindromic](Other/4136-minimum-operations-to-make-array-palindromic/README.md) | [Other](Other/README.md) | Medium | Solved | 1 | 2026-12-06 | 2026-12-06 |

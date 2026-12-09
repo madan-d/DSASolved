@@ -4,11 +4,12 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 27 | 27 | 0 | 11 | 13 | 3 |
+| 29 | 29 | 0 | 12 | 14 | 3 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [Two Sum](../Array/0001-two-sum/README.md) | Easy | Solved | 2 | python3 | 2024-09-03 |
+| 15 | [3Sum](../Array/0015-3sum/README.md) | Medium | Solved | 1 | python3 | 2026-12-01 |
 | 26 | [Remove Duplicates from Sorted Array](../Array/0026-remove-duplicates-from-sorted-array/README.md) | Easy | Solved | 2 | python3 | 2025-11-28 |
 | 27 | [Remove Element](../Array/0027-remove-element/README.md) | Easy | Solved | 1 | python3 | 2024-09-16 |
 | 41 | [First Missing Positive](../Array/0041-first-missing-positive/README.md) | Hard | Solved | 1 | python3 | 2026-06-17 |
@@ -25,6 +26,7 @@
 | 121 | [Best Time to Buy and Sell Stock](../Array/0121-best-time-to-buy-and-sell-stock/README.md) | Easy | Solved | 1 | python3 | 2026-06-17 |
 | 122 | [Best Time to Buy and Sell Stock II](../Array/0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium | Solved | 1 | python3 | 2024-12-10 |
 | 128 | [Longest Consecutive Sequence](../Array/0128-longest-consecutive-sequence/README.md) | Medium | Solved | 1 | python3 | 2024-11-21 |
+| 136 | [Single Number](../Array/0136-single-number/README.md) | Easy | Solved | 1 | python3 | 2026-07-06 |
 | 189 | [Rotate Array](../Array/0189-rotate-array/README.md) | Medium | Solved | 2 | python3 | 2026-07-06 |
 | 204 | [Count Primes](../Array/0204-count-primes/README.md) | Medium | Solved | 1 | python3 | 2024-12-10 |
 | 217 | [Contains Duplicate](../Array/0217-contains-duplicate/README.md) | Easy | Solved | 1 | python3 | 2024-11-19 |

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 0,
+  "synced_through": 2210859731,
   "problems": {
     "add-two-integers": {
       "id": "2235",
@@ -823,6 +823,114 @@
       },
       "submissions": [
         {"id":2058095914,"status":"Accepted","lang":"python3","timestamp":1783345367,"runtime":"16 ms","memory":"21.8 MB"}
+      ]
+    },
+    "single-number": {
+      "id": "136",
+      "title": "Single Number",
+      "slug": "single-number",
+      "difficulty": "Easy",
+      "tags": ["Array","Bit Manipulation"],
+      "topic": "Array",
+      "dir": "Array/0136-single-number",
+      "first_attempt_at": 1783345607,
+      "last_attempt_at": 1783345607,
+      "solved_at": 1783345607,
+      "languages": {
+        "python3": {"file":"solution.py","id":2058100061,"status":"Accepted","lang":"python3","timestamp":1783345607,"runtime":"2 ms","memory":"21.5 MB"}
+      },
+      "submissions": [
+        {"id":2058100061,"status":"Accepted","lang":"python3","timestamp":1783345607,"runtime":"2 ms","memory":"21.5 MB"}
+      ]
+    },
+    "3sum": {
+      "id": "15",
+      "title": "3Sum",
+      "slug": "3sum",
+      "difficulty": "Medium",
+      "tags": ["Array","Two Pointers","Sorting"],
+      "topic": "Array",
+      "dir": "Array/0015-3sum",
+      "first_attempt_at": 1796125039,
+      "last_attempt_at": 1796125039,
+      "solved_at": 1796125039,
+      "languages": {
+        "python3": {"file":"solution.py","id":2207135200,"status":"Accepted","lang":"python3","timestamp":1796125039,"runtime":"616 ms","memory":"22.1 MB"}
+      },
+      "submissions": [
+        {"id":2207135200,"status":"Accepted","lang":"python3","timestamp":1796125039,"runtime":"616 ms","memory":"22.1 MB"}
+      ]
+    },
+    "time-needed-to-receive-candy": {
+      "id": "4130",
+      "title": "Time Needed to Receive Candy",
+      "slug": "time-needed-to-receive-candy",
+      "difficulty": "Medium",
+      "tags": [],
+      "topic": "Other",
+      "dir": "Other/4130-time-needed-to-receive-candy",
+      "first_attempt_at": 1796482196,
+      "last_attempt_at": 1796482196,
+      "solved_at": 1796482196,
+      "languages": {
+        "python3": {"file":"solution.py","id":2210061309,"status":"Accepted","lang":"python3","timestamp":1796482196,"runtime":"0 ms","memory":"19.1 MB"}
+      },
+      "submissions": [
+        {"id":2210061309,"status":"Accepted","lang":"python3","timestamp":1796482196,"runtime":"0 ms","memory":"19.1 MB"}
+      ]
+    },
+    "decrypt-the-message": {
+      "id": "4131",
+      "title": "Decrypt the Message",
+      "slug": "decrypt-the-message",
+      "difficulty": "Medium",
+      "tags": [],
+      "topic": "Other",
+      "dir": "Other/4131-decrypt-the-message",
+      "first_attempt_at": 1796482947,
+      "last_attempt_at": 1796482947,
+      "solved_at": 1796482947,
+      "languages": {
+        "python3": {"file":"solution.py","id":2210079681,"status":"Accepted","lang":"python3","timestamp":1796482947,"runtime":"1281 ms","memory":"21.8 MB"}
+      },
+      "submissions": [
+        {"id":2210079681,"status":"Accepted","lang":"python3","timestamp":1796482947,"runtime":"1281 ms","memory":"21.8 MB"}
+      ]
+    },
+    "k-step-array-simulation": {
+      "id": "4134",
+      "title": "K-Step Array Simulation",
+      "slug": "k-step-array-simulation",
+      "difficulty": "Easy",
+      "tags": [],
+      "topic": "Other",
+      "dir": "Other/4134-k-step-array-simulation",
+      "first_attempt_at": 1796569448,
+      "last_attempt_at": 1796569448,
+      "solved_at": 1796569448,
+      "languages": {
+        "python3": {"file":"solution.py","id":2210851155,"status":"Accepted","lang":"python3","timestamp":1796569448,"runtime":"137 ms","memory":"18.7 MB"}
+      },
+      "submissions": [
+        {"id":2210851155,"status":"Accepted","lang":"python3","timestamp":1796569448,"runtime":"137 ms","memory":"18.7 MB"}
+      ]
+    },
+    "minimum-operations-to-make-array-palindromic": {
+      "id": "4136",
+      "title": "Minimum Operations to Make Array Palindromic",
+      "slug": "minimum-operations-to-make-array-palindromic",
+      "difficulty": "Medium",
+      "tags": [],
+      "topic": "Other",
+      "dir": "Other/4136-minimum-operations-to-make-array-palindromic",
+      "first_attempt_at": 1796570290,
+      "last_attempt_at": 1796570290,
+      "solved_at": 1796570290,
+      "languages": {
+        "python3": {"file":"solution.py","id":2210859731,"status":"Accepted","lang":"python3","timestamp":1796570290,"runtime":"236 ms","memory":"39.2 MB"}
+      },
+      "submissions": [
+        {"id":2210859731,"status":"Accepted","lang":"python3","timestamp":1796570290,"runtime":"236 ms","memory":"39.2 MB"}
       ]
     }
   }
