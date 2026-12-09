@@ -20,3 +20,5 @@ Filed under their main topic, but they use this one too.
 | # | Problem | Filed under | Difficulty | Status |
 | --- | --- | --- | --- | --- |
 | 48 | [Rotate Image](../Array/0048-rotate-image/README.md) | Array | Medium | Solved |
+| 204 | [Count Primes](../Array/0204-count-primes/README.md) | Array | Medium | Solved |
+| 445 | [Add Two Numbers II](../Linked-List/0445-add-two-numbers-ii/README.md) | Linked List | Medium | Solved |
